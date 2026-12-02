@@ -1,0 +1,13 @@
+{
+  "review_id": "SYN-REV-01",
+  "findings": [
+    {"id": "F-01", "kind": "field-conflict", "evidence_ids": ["E-02", "E-01"]},
+    {"id": "F-02", "kind": "missing-evidence", "evidence_ids": ["E-03"]}
+  ],
+  "evidence": [
+    {"id": "E-01", "sheet": "LedgerA", "row": 2, "field": "currency", "state": "present", "value": "CNY"},
+    {"id": "E-02", "sheet": "LedgerB", "row": 4, "field": "currency", "state": "present", "value": "USD"},
+    {"id": "E-03", "sheet": "LedgerB", "row": 6, "field": "date", "state": "missing"},
+    {"id": "E-04", "sheet": "LedgerA", "row": 9, "field": "amount-minor", "state": "present", "value": 21000}
+  ]
+}
